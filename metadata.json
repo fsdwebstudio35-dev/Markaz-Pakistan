@@ -1,0 +1,6 @@
+{
+  "name": "Markaz — Online Shopping in Pakistan",
+  "description": "Pakistan's online marketplace — millions of products at the best prices, with cash on delivery and 7-day returns. Shop, or resell and earn from home.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
